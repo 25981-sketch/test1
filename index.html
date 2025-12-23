@@ -1,0 +1,140 @@
+<!DOCTYPE html>!DO<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gundam - ประวัติส่วนตัว</title>
+    <style>
+        /* ธีมสี: แดง, น้ำเงิน, ขาว */
+        :root {
+            --color-red: #E30613;    /* แดง (Gundam Primary Red) */
+            --color-blue: #0A1448;   /* น้ำเงินเข้ม (Gundam Primary Blue/Navy) */
+            --color-white: #F0F0F0;  /* ขาวนวล (Background/Text contrast) */
+            --color-dark: #333333;   /* สีเข้มสำหรับข้อความ */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-white); /* พื้นหลังหลัก: ขาว */
+            color: var(--color-dark);
+            line-height: 1.6;
+        }
+
+        /* ส่วนหัวเรื่อง (Header) */
+        header {
+            background-color: var(--color-red); /* พื้นหลัง: แดง */
+            color: white; /* ตัวอักษร: ขาว */
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--color-blue); /* ขอบล่าง: น้ำเงิน */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* เนื้อหาหลัก (Main Content) */
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 30px 0;
+        }
+
+        /* กล่องแนะนำตัว (Profile Section) */
+        .profile-box {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-left: 10px solid var(--color-blue); /* เน้นด้วยสีน้ำเงิน */
+        }
+
+        .profile-box h2 {
+            color: var(--color-blue); /* หัวข้อรอง: น้ำเงิน */
+            border-bottom: 2px solid var(--color-red); /* ขีดเส้นใต้: แดง */
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        /* รูปภาพ (Image Section) */
+        .gundam-image {
+            text-align: center;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px dashed var(--color-red); /* กรอบรูป: แดง */
+        }
+
+        .gundam-image img {
+            max-width: 100%;
+            height: auto;
+            display: block; /* จัดกึ่งกลางรูปภาพ */
+            margin: 0 auto 10px auto;
+            border: 3px solid var(--color-blue); /* กรอบรูป: น้ำเงิน */
+        }
+
+        .gundam-image a {
+            color: var(--color-red);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .gundam-image a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Gundam 🛡️</h1>
+    </header>
+
+    <div class="container">
+
+        <section class="profile-box">
+            <h2>✨ ข้อมูลนักบิน/โมบิลสูท (แนะนำตัว)</h2>
+            <p><strong>ชื่อ:</strong> นายดรัณภพ คำปาเครือ</p>
+            <p><strong>ฉายา/โค้ดเนม:</strong> Freedom</p>
+            <p><strong>บทบาท:</strong> เป็นนักเรียนกำลังศึกษาอยู่ชั้นมัธยมศึกษาปี่ที่5ห้อง5 อยู่เเผนกวิทยาการคอมพิวเตอร์ โรงเรียนราชวินิต มัธยม</p>
+            <p><strong>ความสนใจ:</strong> การต่อกันพลา, การเล่นเกม</p>
+            <p><strong>ข้อความภารกิจ:</strong> "ผมพร้อมที่จะปฏิบัติภารกิจและปกป้องสันติภาพแล้ว!"</p>
+        </section>
+
+        <section class="gundam-image">
+            <h2>⚙️ Mobile Suit/Gunpla Image</h2>
+            <a href="[ใส่ URL ลิงก์ปลายทางที่นี่]" target="_blank">
+                <img src="https://i.pinimg.com/736x/5a/f7/19/5af7199ea73438d3ff96e791affa478b.jpg" alt="รูปภาพ Mobile Suit/กันพลา">
+            </a>
+            <p>คลิกที่รูปภาพเพื่อดูข้อมูลเพิ่มเติม: <a href="[ใส่ URL ลิงก์ปลายทางที่นี่]" target="_blank">View Specs</a></p>
+        </section>
+
+    </div>
+    <section class="buy-section">
+        <h2>💰 Mobile Suit Price & Order Link</h2>
+        
+        <div class="price-info">
+            <p><strong>รุ่น/เกรด:</strong>  HG</p>
+            <p class="price">
+                ราคา: <span>฿[941]</span>
+            </p>
+        </div>
+        
+        <a href="https://shopee.co.th/-%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B9%88%E0%B8%87-%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B9%89%E0%B8%A1-Bandai-HG-1-144-RISING-FREEDOM-GUNDAM-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-%E0%B8%AA%E0%B9%8D%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%B8%E0%B9%88%E0%B8%A1-i.906878564.24160550870?is_from_signup=true" target="_blank" class="buy-button">
+            🚀 สั่งซื้อ Mobile Suit Now!
+        </a>
+
+        <p class="note">
+            *ราคานี้อาจมีการเปลี่ยนแปลงตามโปรโมชั่นของร้านค้า กรุณาตรวจสอบอีกครั้ง
+        </p>
+    </section>
+</body>
+</html>
